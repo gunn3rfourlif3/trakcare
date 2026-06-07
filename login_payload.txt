@@ -1,0 +1,9 @@
+login_payload = {
+    "WEBSCRIPT": "web.DEBDebtor.FindList",
+    "COMPONENT": "web.DEBDebtor.FindList",
+    "METHOD": "FindList",
+    "CONTEXT": "W5",
+    "TUID": "1",
+    "p1": surname,
+    "p2": first_name
+}
